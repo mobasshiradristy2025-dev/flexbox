@@ -1,0 +1,102 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 15px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Logo */
+.logo {
+    background-color: #bdbdbd;
+    padding: 20px;
+}
+
+/* Navigation */
+.navigation {
+    background-color: #999;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* Banner */
+.banner {
+    background-color: #c4c4c4;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Main Content */
+.main-content {
+    display: flex;
+    gap: 15px;
+    min-height: 350px;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #bdbdbd;
+    flex: 1;
+    padding: 20px;
+}
+
+.sidebar p {
+    margin-top: 20px;
+}
+
+/* Body Area */
+.body-area {
+    background-color: #c4c4c4;
+    flex: 3;
+    padding: 20px;
+    text-align: center;
+}
+
+.body-area img {
+    width: 80%;
+    max-height: 180px;
+    object-fit: cover;
+    margin: 15px 0;
+}
+
+/* Footer */
+.footer {
+    background-color: #999;
+    padding: 18px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .main-content {
+        flex-direction: column;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
